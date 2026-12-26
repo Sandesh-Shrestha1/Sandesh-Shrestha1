@@ -7,9 +7,6 @@
 <body>
     <div class="heading">
         <p>GIT HUB Profile</p>
-        <video autoplay muted loop playsinline controls>
-            <source src="img/ak47_black-ascii.mp4" type="video/webm">
-    </video>
     </div>
     <div class="main">🚀 Currently Learning
         <h2>Hello World, I'm Sandesh</h2>
@@ -38,7 +35,7 @@
                 <img src="img/instagram-dark.svg" target="_blank">
             </a>
             <a href="https://sandeshportfolio1.netlify.app/"> 
-                <img src="img/favicon.png" target="_blank">
+                <img src="img/favicon.png" target="_blank" style="width: 25px; height: auto; margin-right: 20px;">
             </a>
             <h2>Languages</h2>
             <img align="left" alt="Visual Studio Code" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" style="background-color: red;" style="padding-right:10px;" class="vscode-icon" />
