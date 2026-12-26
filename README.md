@@ -37,6 +37,9 @@
             <a href="https://www.instagram.com/sndsh___stha/">
                 <img src="img/instagram-dark.svg" target="_blank">
             </a>
+            <a href="https://sandeshportfolio1.netlify.app/"> 
+                <img src="img/favicon.png" target="_blank">
+            </a>
             <h2>Languages</h2>
             <img align="left" alt="Visual Studio Code" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" style="background-color: red;" style="padding-right:10px;" class="vscode-icon" />
             <img align="left" alt="HTML5" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" style="padding-right:10px;" />
